@@ -50,3 +50,18 @@ SAGE library is still in a development phase, some functions can change in futur
 * VOID SAGE_DebugLog(char * format, args...) : print debug log in console.
 * VOID SAGE_TraceLog(char * format, args...) : print trace log in console.
 * BOOL SAGE_HasLogLevel(LONG level) : tell if the log level is active.
+
+### Memory management functions
+
+* APTR SAGE_AllocMem(ULONG size) : allocate public memory bloc, return NULL on error.
+* APTR SAGE_AllocAlignMem(ULONG size, ULONG align) : allocate aligned public memory bloc, return NULL on error.
+* APTR SAGE_AllocChipMem(ULONG size) : allocate chip memory bloc, return NULL on error.
+* APTR SAGE_AllocAlignChipMem(ULONG size, ULONG align) : allocate aligned chip memory bloc, return NULL on error.
+* APTR SAGE_AllocFastMem(ULONG size) : allocate fast memory bloc, return NULL on error.
+* APTR SAGE_AllocAlignFastMem(ULONG size, ULONG align) : allocate aligned fast memory bloc, return NULL on error.
+* VOID SAGE_FreeMem(APTR bloc) : release a memory bloc.
+* VOID SAGE_ReleaseMem(VOID) : release all reserved memory.
+* VOID SAGE_DumpMemory(VOID) : dump the memory list in console.
+* ULONG SAGE_AvailMem(VOID) : return the available memory size.
+* ULONG SAGE_AvailChipMem(VOID) : return the available chip memory size.
+* ULONG SAGE_AvailFastMem(VOID) : return the available fast memory size.
