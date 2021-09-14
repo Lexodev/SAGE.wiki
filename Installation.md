@@ -11,3 +11,8 @@
     |_ Projects
        |_ SAGE
        |_ LibInclude
+
+
+**Add in your user-startup**
+
+assign LibInclude: "Work:Projects/LibInclude"
