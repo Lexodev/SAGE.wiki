@@ -21,3 +21,32 @@ SAGE library is still in a development phase, some functions can change in futur
 * STRPTR SAGE_GetVersion(VOID) : return the library version string.
 * VOID SAGE_UseAMMX(BOOL activate) : activate/deactivate the AMMX acceleration.
 * VOID SAGE_Pause(ULONG ticks) : pause the program for ticks*1/50 of seconds.
+
+### Error management functions
+* VOID SAGE_SetError(LONG error) : set the current error code.
+* LONG SAGE_GetErrorCode(VOID) : get the last error code.
+* STRPTR SAGE_GetErrorString(VOID) : get the last error string.
+* VOID SAGE_DisplayError(VOID) : display the last error in console.
+
+### Console log functions
+
+* VOID SAGE_SetLogLevel(LONG level) : set the application log level.
+
+      Available levels : SLOG_ALL          Activate all level
+                         SLOG_TRACE        Trace level (lower level)
+                         SLOG_DEBUG        Debug level
+                         SLOG_INFO         Information level
+                         SLOG_WARNING      Warning level
+                         SLOG_ERROR        Error level
+                         SLOG_FATAL        Fatal level
+                         SLOG_OFF          Desactivate all level
+                         SLOG_APPLICATION  Application level (higher level, not maskable)
+
+* VOID SAGE_AppliLog(char * format, args...) : print application log in console.
+* VOID SAGE_FatalLog(char * format, args...) : print fatal log in console.
+* VOID SAGE_ErrorLog(char * format, args...) : print error log in console.
+* VOID SAGE_WarningLog(char * format, args...) : print warning log in console.
+* VOID SAGE_InfoLog(char * format, args...) : print info log in console.
+* VOID SAGE_DebugLog(char * format, args...) : print debug log in console.
+* VOID SAGE_TraceLog(char * format, args...) : print trace log in console.
+* BOOL SAGE_HasLogLevel(LONG level) : tell if the log level is active.
