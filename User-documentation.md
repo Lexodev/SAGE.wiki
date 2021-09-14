@@ -1,12 +1,12 @@
-## Simple Amiga Game Engine documentation
+# Simple Amiga Game Engine documentation
 
-### Prerequisite
+## Prerequisite
 To run SAGE programs your Amiga should have CGX/P96 for all graphics rendering, AHI for audio, a TCP/IP stack for network functions and at least Amiga OS 3.1.
 
-### Preambule
+## Preambule
 SAGE library is still in a development phase, some functions can change in future versions.
 
-### Library management functions
+## Library management functions
 * BOOL SAGE_Init(LONG modules) : init the SAGE library and activate modules, return TRUE on success, FALSE on error.
 
       Available modules : SMOD_NONE           No module, only core functions (logs, memory, errors, thread)
@@ -22,13 +22,13 @@ SAGE library is still in a development phase, some functions can change in futur
 * VOID SAGE_UseAMMX(BOOL activate) : activate/deactivate the AMMX acceleration.
 * VOID SAGE_Pause(ULONG ticks) : pause the program for ticks*1/50 of seconds.
 
-### Error management functions
+## Error management functions
 * VOID SAGE_SetError(LONG error) : set the current error code.
 * LONG SAGE_GetErrorCode(VOID) : get the last error code.
 * STRPTR SAGE_GetErrorString(VOID) : get the last error string.
 * VOID SAGE_DisplayError(VOID) : display the last error in console.
 
-### Console log functions
+## Console log functions
 
 * VOID SAGE_SetLogLevel(LONG level) : set the application log level.
 
@@ -51,7 +51,7 @@ SAGE library is still in a development phase, some functions can change in futur
 * VOID SAGE_TraceLog(char * format, args...) : print trace log in console.
 * BOOL SAGE_HasLogLevel(LONG level) : tell if the log level is active.
 
-### Memory management functions
+## Memory management functions
 
 * APTR SAGE_AllocMem(ULONG size) : allocate public memory bloc, return NULL on error.
 * APTR SAGE_AllocAlignMem(ULONG size, ULONG align) : allocate aligned public memory bloc, return NULL on error.
